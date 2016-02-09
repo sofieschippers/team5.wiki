@@ -1,0 +1,1 @@
+Individuele deel van Sofie Schippers 
