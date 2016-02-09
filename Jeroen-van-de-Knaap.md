@@ -1,3 +1,2 @@
-Week 1:
-
+Individueel deel van **Jeroen van der Knaap**
 
