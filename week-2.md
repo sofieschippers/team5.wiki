@@ -1,6 +1,6 @@
 # Analyseren
 
-##  PERCEPTIE versus COGNITIE #14 
+###  PERCEPTIE versus COGNITIE #14 
 
 
 *     Maak inzichtelijk met behulp van schetsen het verschil tussen gewaarwording / perceptie & cognitie. Doe dit aan de hand van concrete voorbeelden.
