@@ -8,30 +8,38 @@ Welkom bij de teamwiki van team 5! Wij zijn een groep denkers. Ons team bestaat 
 * [Sofie Schippers](https://github.com/sofieschippers/team5/wiki/Sofie-Schippers)
 
 ## Week 1!
-Rosanne
+auteur: Rosanne
 * **Analyseren:** Q-edison spelen
 * **Ontwerpen:** Concept
 * **Prototypen:** Proberen programeren/zoeken naar lijnscanners
 * **Testen:** Test met lijnen
 
 ## Week 2!
-Sofie
+auteur: Sofie
 * **Analyseren:** Hebben we van de Q edison geleerd?
 * **Ontwerpen:** problemen opstellen (flowchart per persoon gemaakt)
 * **Prototypen:** mens vs edison
 * **Testen:** Vastlopen betreft koppeling concept
 
 ## Week 3!
-Michiel
+auteur: Michiel
 * **Analyseren:** Rolf mega telaat, beetje stop vragen beantwoord
 * **Ontwerpen:** Concept herformuleren naar [Stress -> Rust + koffiepauze](https://github.com/Bellcaunion/ubipsych/wiki/W3:-Ontwerpen)
 * **Prototypen:** Warme sensor systeem opbouwen + eerste arduino ervaringen [(filmpjes etc.)](https://github.com/Bellcaunion/ubipsych/wiki/W3:-Prototypen)
 * **Testen:** Vervolg traject uitstippelen (sensoren bestellen etc.)
 
 ## Week 5!
-Rick
+auteur: Rick
+
+In week 5 hebben wij ons bezig gehouden met het afkaderen van ons concept richting de expo. Wat wij precies nodig hebben en willen doen om dit doel te bereiken. Ook hebben wij een stresstest gedaan met een hardslag meter om te kijken of er een verschil te merken is tussen; een ontspannings spel als Patience en een stress spel als Flappybird, betreft BPM.
+
+[Weekverslag week 5...](https://github.com/sofieschippers/team5/wiki/Week-5)
+
+* **FOTO'S toevoegen hardslagtest!!!!!!!!!!!!!!!!!!!!**
 
 ## Road to the Expo
-Jeroen
+auteur: Jeroen
+
+zie: https://github.com/buimf/ubipsych/issues/32 -> laatste punt
 
 ## conclusie
