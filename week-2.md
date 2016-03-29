@@ -1,4 +1,4 @@
-### # Ontwerpen:
+### Ontwerpen:
 Tijdens deze les hebben wij gekeken naar de verschillende flow charts die passen bij ons ontwerp doel.
 
 Nogmaals ons ontwerp doel:
@@ -26,7 +26,8 @@ De mens kan dit uiteraard ook allemaal, maar de mens kan nog veel complexere din
 
 Het belangrijkste verschil tussen een mens en een robot is dat mensen kunnen nadenken en daarop reageren. Dit is waar de robot stopt en dan ook een punt waar wij rekening mee moeten houden.
 
-### prototypen: Tijdens deze les zijn we vooral gaan kijken welke sensoren er überhaupt bestaan. We zijn met zijn alle op internet gaan kijken en zoeken naar lijsten met sensoren. Voorbeelden van sensoren zijn:
+### prototypen: 
+Tijdens deze les zijn we vooral gaan kijken welke sensoren er überhaupt bestaan. We zijn met zijn alle op internet gaan kijken en zoeken naar lijsten met sensoren. Voorbeelden van sensoren zijn:
 
 - temperatuur + vochtigheid sensor
 - infrarood sensor
@@ -46,4 +47,5 @@ Sensoren die ons handig leken waren:
 - hartslag sensor
 - afstandssensor
 
-### Testen: Tijdens de les van het testen liepen wij vast. Wij moesten ons eerst bedenken of we gingen voorkomen of genezen van ons probleem.
+### Testen: 
+Tijdens de les van het testen liepen wij vast. Wij moesten ons eerst bedenken of we gingen voorkomen of genezen van ons probleem.
