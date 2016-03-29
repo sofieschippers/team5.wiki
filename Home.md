@@ -37,8 +37,6 @@ In week 5 hebben wij ons bezig gehouden met het afkaderen van ons concept richti
 
 [Weekverslag week 5...](https://github.com/sofieschippers/team5/wiki/Week-5)
 
-* **FOTO'S toevoegen hardslagtest!!!!!!!!!!!!!!!!!!!!**
-
 ## Road to the Expo
 auteur: Jeroen
 
