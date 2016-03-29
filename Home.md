@@ -21,6 +21,8 @@ auteur: Sofie
 * **Prototypen:** mens vs edison
 * **Testen:** Vastlopen betreft koppeling concept
 
+[Weekverslag week 2...](https://github.com/sofieschippers/team5/wiki/week-2)
+
 ## Week 3!
 auteur: Michiel
 * **Analyseren:** Rolf mega telaat, beetje stop vragen beantwoord
