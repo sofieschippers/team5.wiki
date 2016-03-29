@@ -34,3 +34,12 @@ Tijdens het testen zijn we snel begonnen met het opbouwen van onze setup zoals w
 De test hebben we herhaalt met Michiel. Het verschil was bij hem minder zichtbaar, omdat het hem minder kon schelen dat die af ging. Maar er was een marginaal verschil te zien doordat Flappybird wel meer focus vereist dan patience.
 
 Al met al levert het verschil in druk en focus een hardslag verschil op die wij als stressniveau kunnen gebruiken als data. Wel moeten we een plan verzinnen voor de uitwerking naar een output die wij kunnen inzetten als verschil om de pauze te activeren zoals wij in ons concept omschreven hebben. Dit gaat nog wel een uitdaging worden, maar we hebben er vertrouwen in dat het ons gaat lukken dit te ontwikkelen voor de expo.
+
+![103vq2do](https://cloud.githubusercontent.com/assets/9056333/14102082/e11f2122-f598-11e5-905d-3981fee868ba.jpg)
+![ih1izs73](https://cloud.githubusercontent.com/assets/9056333/14102084/e13f8106-f598-11e5-949c-3938203fe227.jpg)
+![kcflkizn](https://cloud.githubusercontent.com/assets/9056333/14102089/e1499f2e-f598-11e5-84fe-063cef61ed44.jpg)
+![pnjmfttu](https://cloud.githubusercontent.com/assets/9056333/14102087/e1461200-f598-11e5-9d07-6341ac7fdf92.jpg)
+![rst9ulpx](https://cloud.githubusercontent.com/assets/9056333/14102088/e1465756-f598-11e5-9323-26b6ba628298.jpg)
+![szcktozk](https://cloud.githubusercontent.com/assets/9056333/14102086/e1454e60-f598-11e5-9a25-e4f898d94956.jpg)
+![urrx_xiu](https://cloud.githubusercontent.com/assets/9056333/14102085/e1422c30-f598-11e5-90e8-9b5db6ede318.jpg)
+![0uome1l4](https://cloud.githubusercontent.com/assets/9056333/14102090/e1529f84-f598-11e5-9eaa-dd760e1945a2.jpg)
