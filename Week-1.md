@@ -13,5 +13,6 @@ Om verder te gaan met het project hebben we een gekeken naar waar de pijnpunten 
 Om kennis te maken met de Q edison hebben wij geprobeerd of een q edison ook over een lijn heen rijd op het moment dat die niet helemaal doorgetrokken is. Zie foto’s:
 
 
+![](https://cloud.githubusercontent.com/assets/17162268/14104759/2b06782c-f5a7-11e5-82bb-a8d95593a078.jpg)
 
 Ook hebben we gekeken hoe de q edison reageert op licht, en op geluid (in je handen klappen).
