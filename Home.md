@@ -14,6 +14,8 @@ auteur: Rosanne
 * **Prototypen:** Proberen programeren/zoeken naar lijnscanners
 * **Testen:** Test met lijnen
 
+[Weekverslag week 1...](https://github.com/sofieschippers/team5/wiki/week-1)
+
 ## Week 2!
 auteur: Sofie
 * **Analyseren:** Hebben we van de Q edison geleerd?
@@ -40,6 +42,10 @@ In week 5 hebben wij ons bezig gehouden met het afkaderen van ons concept richti
 ## Road to the Expo
 auteur: Jeroen
 
-zie: https://github.com/buimf/ubipsych/issues/32 -> laatste punt
+[werken naar de expo...](https://github.com/sofieschippers/team5/wiki/pre-expo)
+[de expo...](https://github.com/sofieschippers/team5/wiki/expo)
 
 ## conclusie
+auteur: Jeroen
+
+[conclusie werkcolleges...](https://github.com/sofieschippers/team5/wiki/conclusie)
