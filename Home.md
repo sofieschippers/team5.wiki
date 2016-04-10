@@ -48,4 +48,4 @@ auteur: Jeroen
 ## conclusie
 auteur: Jeroen
 
-* [conclusie werkcolleges...](https://github.com/sofieschippers/team5/wiki/conclusie)
+* [conclusie werkcolleges...](https://github.com/sofieschippers/team5/wiki/conclusie-werkcolleges)
