@@ -42,7 +42,7 @@ In week 5 hebben wij ons bezig gehouden met het afkaderen van ons concept richti
 ## Road to the Expo
 auteur: Jeroen
 
-* [werken naar de expo...](https://github.com/sofieschippers/team5/wiki/pre-expo)
+* [werken naar de expo...](https://github.com/sofieschippers/team5/wiki/werken-naar-de-expo)
 * [de expo...](https://github.com/sofieschippers/team5/wiki/expo)
 
 ## conclusie
