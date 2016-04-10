@@ -14,7 +14,7 @@ auteur: Rosanne
 * **Prototypen:** Proberen programeren/zoeken naar lijnscanners
 * **Testen:** Test met lijnen
 
-[Weekverslag week 1...](https://github.com/sofieschippers/team5/wiki/week-1)
+* [Weekverslag week 1...](https://github.com/sofieschippers/team5/wiki/week-1)
 
 ## Week 2!
 auteur: Sofie
@@ -23,7 +23,7 @@ auteur: Sofie
 * **Prototypen:** mens vs edison
 * **Testen:** Vastlopen betreft koppeling concept
 
-[Weekverslag week 2...](https://github.com/sofieschippers/team5/wiki/week-2)
+* [Weekverslag week 2...](https://github.com/sofieschippers/team5/wiki/week-2)
 
 ## Week 3!
 auteur: Michiel
@@ -37,15 +37,15 @@ auteur: Rick
 
 In week 5 hebben wij ons bezig gehouden met het afkaderen van ons concept richting de expo. Wat wij precies nodig hebben en willen doen om dit doel te bereiken. Ook hebben wij een stresstest gedaan met een hardslag meter om te kijken of er een verschil te merken is tussen; een ontspannings spel als Patience en een stress spel als Flappybird, betreft BPM.
 
-[Weekverslag week 5...](https://github.com/sofieschippers/team5/wiki/Week-5)
+* [Weekverslag week 5...](https://github.com/sofieschippers/team5/wiki/Week-5)
 
 ## Road to the Expo
 auteur: Jeroen
 
-[werken naar de expo...](https://github.com/sofieschippers/team5/wiki/pre-expo)
-[de expo...](https://github.com/sofieschippers/team5/wiki/expo)
+* [werken naar de expo...](https://github.com/sofieschippers/team5/wiki/pre-expo)
+* [de expo...](https://github.com/sofieschippers/team5/wiki/expo)
 
 ## conclusie
 auteur: Jeroen
 
-[conclusie werkcolleges...](https://github.com/sofieschippers/team5/wiki/conclusie)
+* [conclusie werkcolleges...](https://github.com/sofieschippers/team5/wiki/conclusie)
