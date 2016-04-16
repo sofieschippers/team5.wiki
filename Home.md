@@ -27,10 +27,12 @@ auteur: Sofie
 
 ## Week 3!
 auteur: Michiel
-* **Analyseren:** Rolf mega telaat, beetje stop vragen beantwoord
-* **Ontwerpen:** Concept herformuleren naar [Stress -> Rust + koffiepauze](https://github.com/Bellcaunion/ubipsych/wiki/W3:-Ontwerpen)
-* **Prototypen:** Warme sensor systeem opbouwen + eerste arduino ervaringen [(filmpjes etc.)](https://github.com/Bellcaunion/ubipsych/wiki/W3:-Prototypen)
-* **Testen:** Vervolg traject uitstippelen (sensoren bestellen etc.)
+* **Analyseren:** Voorkomen of genezen?
+* **Ontwerpen:** Concept herformuleren
+* **Prototypen:** Warmtesensor systeem opbouwen + eerste Arduino ervaringen
+* **Testen:** Vervolg traject
+
+* [Weekverslag week 3...](https://github.com/sofieschippers/team5/wiki/week-3)
 
 ## Week 5!
 auteur: Rick
@@ -42,15 +44,15 @@ In week 5 hebben wij ons bezig gehouden met het afkaderen van ons concept richti
 ## Road to the Expo
 auteur: Jeroen
 
-* [werken naar de expo...](https://github.com/sofieschippers/team5/wiki/werken-naar-de-expo)
-* [de expo...](https://github.com/sofieschippers/team5/wiki/expo)
+* [Werken naar de expo...](https://github.com/sofieschippers/team5/wiki/werken-naar-de-expo)
+* [De expo...](https://github.com/sofieschippers/team5/wiki/expo)
 
 ## Definitief concept
 auteur: Rick
 
 [Definitief concept...](https://github.com/sofieschippers/team5/wiki/Definitief-concept)
 
-## conclusie
+## Conclusie
 auteur: Jeroen
 
-* [conclusie werkcolleges...](https://github.com/sofieschippers/team5/wiki/conclusie-werkcolleges)
+* [Conclusie werkcolleges...](https://github.com/sofieschippers/team5/wiki/conclusie-werkcolleges)
